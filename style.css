@@ -1,0 +1,147 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #223242;
+}
+
+/* Form Containers */
+.signup-container, .signin-container {
+    padding: 40px;
+    border-radius: 20px;
+    border: 8px solid #223242;
+    box-shadow: -5px -5px 15px rgba(255,255,255,0.1),
+                5px 5px 15px rgba(0,0,0,0.35),
+                inset -5px -5px 15px rgba(255,255,255,0.1),
+                inset 5px 5px 15px rgba(0,0,0,0.35);
+}
+
+/* Form Styling */
+.container h2 {
+    text-align: center;
+    color: #00dfc4;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+
+.inputBox {
+    position: relative;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.inputBox input {
+    padding: 12px 10px 12px 48px;
+    border: none;
+    width: 100%;
+    background: #223242;
+    border: 1px solid rgba(0,0,0,0.1);
+    color: #fff;
+    font-weight: 300;
+    border-radius: 25px;
+    font-size: 1em;
+    box-shadow: -5px -5px 15px rgba(255,255,255,0.1),
+    5px 5px 15px rgba(0,0,0,0.35);
+    transition: 0.5s;
+    outline: none;
+}
+
+.inputBox span {
+    position: absolute;
+    left: 0;
+    padding: 12px 10px 12px 48px;
+    pointer-events: none;
+    font-size: 1em;
+    font-weight: 300;
+    transition: 0.5s;
+    letter-spacing: 0.05em;
+    color: rgba(255,255,255,0.5);
+}
+
+.inputBox input:valid ~ span,
+.inputBox input:focus ~ span {
+    color: #00dfc4;
+    border: 1px solid #00dfc4;
+    background: #223242;
+    transform: translateX(25px) translateY(-7px);
+    font-size: 0.6em;
+    padding: 0 8px;
+    border-radius: 10px;
+    letter-spacing: 0.1em;
+}
+
+.inputBox input:valid,
+.inputBox input:focus {
+    border: 1px solid #00dfc4;
+}
+
+.inputBox i {
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    color: #00dfc4;
+    border-right: 1px solid #00dfc4;
+    padding-right: 8px;
+}
+
+.inputBox input[type='submit']{
+    background: #00dfc4;
+    color: #223242;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.1),
+                5px 5px 15px rgba(0, 0, 0, 0.35),
+                inset -5px -5px 15px rgba(255, 255, 255, 0.1),
+                inset 5px 5px 15px rgba(0, 0, 0, 0.35);
+    padding: 10px 0;
+}
+
+/* Link Styling */
+.container p {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+.container p a {
+    color: #00dfc4;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.container p a:hover {
+    color: #fff;
+}
+
+/* Hide the login form by default */
+.signin-container {
+    display: none;
+}
+
+/* Show the login form when active */
+.show-signin {
+    display: block;
+}
+
+/* Hide the signup form when login form is active */
+.hide-signup {
+    display: none;
+}
+
+/* Dashboard Designing */
+
+.container h1{
+    color: #00dfc4;
+}
