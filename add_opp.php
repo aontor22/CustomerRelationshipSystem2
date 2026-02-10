@@ -2,6 +2,8 @@
 header('Content-Type: application/json');
 require_once 'connection.php';
 
+// Add opportunity for the customers
+
 $data = json_decode(file_get_contents('php://input'), true);
 
 $opportunityName = $_POST['Opportunity_Name'] ?? $data['Opportunity_Name'];
