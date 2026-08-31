@@ -1,0 +1,7 @@
+.customer-table-container,
+.contact-table-container,
+.lead-table-container {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #39d2e8;
+}

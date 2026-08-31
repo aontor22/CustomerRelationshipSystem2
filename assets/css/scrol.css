@@ -1,0 +1,98 @@
+
+.header-logo, .footer-logo {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+.header-logo-img, .footer-logo-img {
+    height: 60px;
+    width: auto;
+    vertical-align: middle;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #66cdaa;
+}
+
+header h1 {
+    margin: auto;
+    font-size: 20px;
+}
+
+.datetime {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    text-align: right;
+}
+
+.datetime p {
+    margin: 0;
+}
+
+.customer-table-container table, .contact-table-container table, .lead-table-container{
+    width: 100%; 
+    border-collapse: collapse;
+}
+
+.customer-table-container th, .customer-table-container td,
+.contact-table-container th, .contact-table-container td,
+.lead-table-container th, .lead-table-container td{
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.customer-table-container th,
+.contact-table-container th,
+.lead-table-container th{
+    background-color: #66cdaa; 
+    position: sticky;
+    top: 0;
+} 
+.customer-table-container,
+.contact-table-container,
+.lead-table-container {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #39d2e8;
+}
+
+.customer-details,.customer-list,
+.contact-details, .contact-list,
+.lead-details, .lead-list,
+.opportunities-details, .opportunities-list
+{
+    background-color: #d9f9fb;
+    border: 2px solid #39d2e8;
+    padding: 20px;
+    color: #000;
+    border-radius: 8px;
+}
+.customer-details, .contact-details, .lead-details, .opportunities-details{
+    width: 450px;
+}
+.customer-list, .contact-list, .lead-list, .opportunities-list{
+    width: 1000px;
+}
+td .btn{
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    cursor: pointer;
+    border: none;
+}
+td .btn:nth-child(1){
+    background-color: #571c63;
+}
+td .btn:nth-child(2){
+    background-color: #a00000d2;
+}
+
+form .issue{
+    width: 100%; height: 100px; resize: none;
+}
